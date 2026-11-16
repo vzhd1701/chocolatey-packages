@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>evernote-backup</id>
-    <version>1.14.0</version>
+    <version>1.15.0</version>
     <projectUrl>https://github.com/vzhd1701/evernote-backup</projectUrl>
     <projectSourceUrl>https://github.com/vzhd1701/evernote-backup</projectSourceUrl>
     <packageSourceUrl>https://github.com/vzhd1701/chocolatey-packages</packageSourceUrl>
