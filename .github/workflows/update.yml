@@ -74,6 +74,7 @@ jobs:
           ./update_all.ps1 -ForcedPackages $forced
 
       - name: Push updated packages to Chocolatey
+        id: push
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
@@ -97,11 +98,54 @@ jobs:
 
           $nupkgs | Sort-Object { Get-PushOrder $_ }, Name | ForEach-Object {
             Write-Host "Pushing $($_.Name)"
-            choco push $_.FullName --source https://push.chocolatey.org/ --api-key $env:api_key
-            if ($LASTEXITCODE -ne 0) {
-              throw "choco push failed for $($_.Name) with exit code $LASTEXITCODE"
+
+            # 'Continue' so choco's stderr doesn't throw before the exit code is checked
+            $ErrorActionPreference = 'Continue'
+            $output = (choco push $_.FullName --source https://push.chocolatey.org/ --api-key $env:api_key 2>&1 |
+              ForEach-Object { "$_" }) -join "`n"
+            $exitCode = $LASTEXITCODE
+            $ErrorActionPreference = 'Stop'
+            Write-Host $output
+
+            if ($exitCode -ne 0) {
+              # Pushed by an earlier run whose commit step did not complete
+              if ($output -match 'already exists|Conflict') {
+                Write-Warning "$($_.Name) is already on Chocolatey, treating it as published"
+              } else {
+                throw "choco push failed for $($_.Name) with exit code $exitCode"
+              }
             }
           }
+
+          [IO.File]::AppendAllText($env:GITHUB_OUTPUT, "published=true`n")
+
+      # Commit only after the push, so the repo never records a version that
+      # isn't on Chocolatey. AU's Git plugin can't do this: it commits only
+      # packages AU pushed itself, and AU push is disabled here (au_Push).
+      - name: Commit updated packages
+        if: steps.push.outputs.published == 'true'
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+
+          git add -- automatic
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host 'No package changes to commit'
+            return
+          }
+
+          $updated = @(git diff --cached --name-only -- 'automatic/*/*.nuspec' | ForEach-Object {
+            [xml]$nuspec = Get-Content -Raw -Encoding UTF8 $_
+            "$($nuspec.package.metadata.id) $($nuspec.package.metadata.version)"
+          })
+          $summary = if ($updated) { $updated -join ', ' } else { 'packages' }
+
+          git commit -m "chore(update): $summary"
+          if ($LASTEXITCODE -ne 0) { throw "git commit failed with exit code $LASTEXITCODE" }
+
+          git push origin HEAD:master
+          if ($LASTEXITCODE -ne 0) { throw "git push failed with exit code $LASTEXITCODE" }
 
       - name: Upload artifacts
         if: always()
