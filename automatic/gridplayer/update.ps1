@@ -36,23 +36,16 @@ function Get-GridPlayerLatest {
     $release = Invoke-RestMethod -Uri "https://api.github.com/repos/$releasesRepo/releases/latest" -Headers $headers
     $version = $release.tag_name.TrimStart('v')
 
-    $install32  = Get-GridPlayerAsset $release 'win32-install\.exe$'
     $install64  = Get-GridPlayerAsset $release 'win64-install\.exe$'
-    $portable32 = Get-GridPlayerAsset $release 'win32-portable\.zip$'
     $portable64 = Get-GridPlayerAsset $release 'win64-portable\.zip$'
 
     @{
         Version            = $version
         TagVersion         = $version
-        InstallURL32       = $install32.Url
-        InstallChecksum32  = $install32.Checksum
         InstallURL64       = $install64.Url
         InstallChecksum64  = $install64.Checksum
-        PortableURL32      = $portable32.Url
-        PortableChecksum32 = $portable32.Checksum
         PortableURL64      = $portable64.Url
         PortableChecksum64 = $portable64.Checksum
-        ChecksumType32     = 'sha256'
         ChecksumType64     = 'sha256'
     }
 }

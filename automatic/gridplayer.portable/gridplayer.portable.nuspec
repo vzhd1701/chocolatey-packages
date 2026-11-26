@@ -47,7 +47,7 @@ information about the position, sound volume, loops, aspect ratio, etc.
 
 ## Notes
 
-- Windows 32-bit and 64-bit
+- Windows 64-bit
 - Extracts to the Chocolatey tools location (app files at package root) and adds a PATH shim</description>
 
   </metadata>

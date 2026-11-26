@@ -7,11 +7,8 @@ $params        = Get-PackageParameters
 $packageArgs = @{
   packageName    = $packageName
   unzipLocation  = $unzipLocation
-  url            = 'https://github.com/vzhd1701/gridplayer/releases/download/v0.5.5/GridPlayer-0.5.5-win32-portable.zip'
   url64bit       = 'https://github.com/vzhd1701/gridplayer/releases/download/v0.5.5/GridPlayer-0.5.5-win64-portable.zip'
-  checksum       = '8478c5b982752cf55f65096d3588f2dc300b3674c2518710fd9c09146eac1709'
   checksum64     = '13a7e2ff20267bd902128e4ab07edce135615f1c94efabc327b13c4ec0a94d3d'
-  checksumType   = 'sha256'
   checksumType64 = 'sha256'
 }
 

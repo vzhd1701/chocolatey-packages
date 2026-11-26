@@ -9,8 +9,8 @@ Automatic Chocolatey packages, updated with [chocolatey-au](https://github.com/c
 | Package | Description |
 | --- | --- |
 | [gridplayer](https://community.chocolatey.org/packages/gridplayer) | Virtual package; installs `gridplayer.install` |
-| [gridplayer.install](https://community.chocolatey.org/packages/gridplayer.install) | Inno Setup installer (32-bit and 64-bit) |
-| [gridplayer.portable](https://community.chocolatey.org/packages/gridplayer.portable) | Zip portable (32-bit and 64-bit) |
+| [gridplayer.install](https://community.chocolatey.org/packages/gridplayer.install) | Inno Setup installer (64-bit) |
+| [gridplayer.portable](https://community.chocolatey.org/packages/gridplayer.portable) | Zip portable (64-bit) |
 | [evernote-backup](https://community.chocolatey.org/packages/evernote-backup) | CLI to backup and export Evernote notes (x64) |
 
 ## Folder structure
