@@ -4,8 +4,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
   softwareName   = 'GridPlayer*'
-  url64bit       = 'https://github.com/vzhd1701/gridplayer/releases/download/v0.5.5/GridPlayer-0.5.5-win64-install.exe'
-  checksum64     = '3c13ac01723d7783d44264dcc7311fe01b1f8b535a1dae7398eea8b9cd899595'
+  url64bit       = 'https://github.com/vzhd1701/gridplayer/releases/download/v0.6.0/GridPlayer-0.6.0-win64-install.exe'
+  checksum64     = 'b45d6040a3eee51084e6001ab52b7e46a2cce1d78b8c7abee14ae783005ca6fc'
   checksumType64 = 'sha256'
   # Inno Setup
   silentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'

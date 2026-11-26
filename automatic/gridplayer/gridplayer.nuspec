@@ -2,14 +2,14 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>gridplayer</id>
-    <version>0.5.5</version>
+    <version>0.6.0</version>
     <projectUrl>https://github.com/vzhd1701/gridplayer</projectUrl>
     <projectSourceUrl>https://github.com/vzhd1701/gridplayer</projectSourceUrl>
     <packageSourceUrl>https://github.com/vzhd1701/chocolatey-packages</packageSourceUrl>
     <licenseUrl>https://github.com/vzhd1701/gridplayer/blob/master/LICENSE</licenseUrl>
     <bugTrackerUrl>https://github.com/vzhd1701/gridplayer/issues</bugTrackerUrl>
     <releaseNotes>https://github.com/vzhd1701/gridplayer/blob/master/CHANGELOG.md</releaseNotes>
-    <iconUrl>https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/icons/main/png/128x128.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/icons/main/png/128x128.png</iconUrl>
     <owners>vzhd1701</owners>
     <authors>vzhd1701</authors>
     <title>GridPlayer</title>
@@ -35,11 +35,11 @@ information about the position, sound volume, loops, aspect ratio, etc.
 
 ## Screenshots
 
-[![Screenshot 1](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-001-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-001.png)
-[![Screenshot 2](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-002-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-002.png)
-[![Screenshot 3](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-003-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-003.png)
-[![Screenshot 4](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-004-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.5.5/resources/public/screenshot-004.png)
+[![Screenshot 1](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-001-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-001.png)
+[![Screenshot 2](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-002-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-002.png)
+[![Screenshot 3](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-003-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-003.png)
+[![Screenshot 4](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-004-thumb.png)](https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/public/screenshot-004.png)
 </description>
-  <dependencies><dependency id="gridplayer.install" version="[0.5.5]" /></dependencies>
+  <dependencies><dependency id="gridplayer.install" version="[0.6.0]" /></dependencies>
   </metadata>
 </package>
