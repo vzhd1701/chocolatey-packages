@@ -11,6 +11,7 @@
     <releaseNotes>https://github.com/vzhd1701/evernote-backup/blob/master/CHANGELOG.md</releaseNotes>
     <owners>vzhd1701</owners>
     <authors>vzhd1701</authors>
+    <copyright>Copyright (c) 2019 vzhd1701</copyright>
     <title>evernote-backup</title>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>evernote backup export enex yinxiang cli</tags>

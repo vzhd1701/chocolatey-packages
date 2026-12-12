@@ -12,6 +12,7 @@
     <iconUrl>https://cdn.jsdelivr.net/gh/vzhd1701/gridplayer@v0.6.0/resources/icons/main/png/128x128.png</iconUrl>
     <owners>vzhd1701</owners>
     <authors>vzhd1701</authors>
+    <copyright>Copyright (c) 2021 vzhd1701</copyright>
     <title>GridPlayer (Install)</title>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>gridplayer python player youtube streamlink twitch streaming qt video video-player livestream pyqt5 youtube-dl qt5 vlc libvlc pyqt player-video yt-dlp media multi-video</tags>
